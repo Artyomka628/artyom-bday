@@ -499,3 +499,129 @@ h2 {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+.availability-section {
+  padding: 42px 0 76px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.availability-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.9fr) minmax(0, 1.1fr);
+  align-items: end;
+  gap: 48px;
+}
+
+.availability-copy {
+  max-width: 430px;
+}
+
+.availability-kicker {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+}
+
+.availability-copy h2 {
+  max-width: 420px;
+  font-size: clamp(36px, 4.2vw, 54px);
+  line-height: 1.05;
+}
+
+.availability-date,
+.availability-status {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.availability-status {
+  min-height: 1.7em;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.countdown-unit {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 14px 18px;
+  border-right: 1px solid var(--line);
+}
+
+.countdown-unit:first-child {
+  padding-left: 0;
+}
+
+.countdown-unit:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.countdown-value {
+  color: var(--text);
+  font-size: clamp(30px, 4.2vw, 52px);
+  font-weight: 520;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.07em;
+  line-height: 1;
+}
+
+.countdown-label {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+}
+
+@media (max-width: 760px) {
+  .availability-layout {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .availability-copy {
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 520px) {
+  .availability-section {
+    padding: 30px 0 54px;
+  }
+
+  .availability-copy h2 {
+    font-size: 42px;
+  }
+
+  .availability-date,
+  .availability-status {
+    font-size: 11px;
+  }
+
+  .countdown-unit {
+    gap: 8px;
+    padding: 16px 8px 14px;
+  }
+
+  .countdown-value {
+    font-size: clamp(27px, 8vw, 36px);
+  }
+
+  .countdown-label {
+    font-size: 7px;
+    letter-spacing: 0.08em;
+  }
+}

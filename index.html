@@ -3,100 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f7f2">
+  <meta name="theme-color" content="#F4F7F2">
   <meta name="description" content="Тёплое поздравление с днём рождения.">
-  <title>С днём рождения!</title>
+  <title>С днём рождения</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div class="page-shell">
     <header class="site-header">
-      <a class="brand" href="./" aria-label="На главную">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M19.5 4.5C11.1 4.6 5.3 7.8 5.3 14.1c0 3.1 2.1 5.2 5 5.2 6.4 0 9.2-7.5 9.2-14.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-            <path d="M3.8 21c2.8-5.8 6.7-9.2 12.2-12.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span>Тёплая страница</span>
+      <a class="wordmark" href="./" aria-label="На главную">
+        <span class="wordmark-symbol" aria-hidden="true">А.</span>
+        <span class="wordmark-label">ЛИЧНОЕ ПОЗДРАВЛЕНИЕ</span>
       </a>
-      <span class="header-note">Особенный день</span>
+      <span class="header-meta">ОСОБЕННЫЙ ДЕНЬ</span>
     </header>
 
     <main>
       <section class="hero" aria-labelledby="greeting-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> СЕГОДНЯ ПОВОД ДЛЯ УЛЫБКИ</p>
-          <h1 id="greeting-title">С днём<br>рождения!</h1>
+        <div class="hero-main">
+          <p class="eyebrow"><span class="eyebrow-line"></span> СЕГОДНЯ ЕСТЬ ПОВОД</p>
+          <h1 id="greeting-title">С днём<br>рождения<span class="title-period">.</span></h1>
           <p class="hero-text">
-            Пусть впереди будет много светлых дней, добрых встреч и поводов улыбаться.
-            Пусть рядом остаются те, с кем спокойно и радостно, а задуманное
-            постепенно становится реальностью.
+            Пусть впереди будет больше хороших встреч, спокойных дней
+            и новых впечатлений. Желаю сил на важное, времени на любимое
+            и людей рядом, с которыми можно быть собой.
           </p>
-          <div class="greeting-signoff">
-            <span class="signoff-line"></span>
-            <span>С самыми тёплыми пожеланиями</span>
-          </div>
+          <a class="primary-link" href="#words">
+            <span>Перейти к пожеланиям</span>
+            <span class="button-arrow" aria-hidden="true">↘</span>
+          </a>
         </div>
 
-        <div class="hero-art" aria-hidden="true">
-          <div class="art-wash"></div>
-          <svg class="botanical" viewBox="0 0 360 360" fill="none">
-            <path d="M93 296C139 254 163 212 184 164C203 121 235 85 282 54" stroke="#69886B" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M157 224C116 226 91 206 87 174C120 166 149 181 157 224Z" fill="#DCE8D8" stroke="#69886B" stroke-width="1.5"/>
-            <path d="M157 222C138 204 115 189 91 177" stroke="#91A88F" stroke-width="1.2" stroke-linecap="round"/>
-            <path d="M183 169C178 131 194 105 225 95C238 126 222 153 183 169Z" fill="#E8EFE4" stroke="#69886B" stroke-width="1.5"/>
-            <path d="M184 166C194 142 208 119 223 99" stroke="#91A88F" stroke-width="1.2" stroke-linecap="round"/>
-            <path d="M125 264C90 276 62 263 49 235C78 216 110 226 125 264Z" fill="#E8EFE4" stroke="#69886B" stroke-width="1.5"/>
-            <path d="M123 262C101 249 78 239 53 237" stroke="#91A88F" stroke-width="1.2" stroke-linecap="round"/>
-            <path d="M218 116C224 80 248 61 282 65C282 100 257 121 218 116Z" fill="#DCE8D8" stroke="#69886B" stroke-width="1.5"/>
-            <path d="M220 114C240 94 259 78 279 68" stroke="#91A88F" stroke-width="1.2" stroke-linecap="round"/>
-            <path d="M149 239C153 209 174 191 202 193C202 223 182 242 149 239Z" fill="#F0F4EC" stroke="#69886B" stroke-width="1.5"/>
-            <path d="M151 237C169 221 184 207 199 196" stroke="#91A88F" stroke-width="1.2" stroke-linecap="round"/>
-            <circle cx="87" cy="174" r="3" fill="#69886B"/>
-            <circle cx="225" cy="95" r="3" fill="#69886B"/>
-            <circle cx="49" cy="235" r="3" fill="#69886B"/>
-            <circle cx="282" cy="65" r="3" fill="#69886B"/>
-            <circle cx="202" cy="193" r="3" fill="#69886B"/>
-          </svg>
-          <span class="art-caption">Пусть этот год будет добрым</span>
-          <span class="art-sparkle sparkle-one">✳</span>
-          <span class="art-sparkle sparkle-two">✳</span>
-        </div>
+        <aside class="hero-aside" aria-label="Пожелание на новый год жизни">
+          <span class="aside-index" aria-hidden="true">01</span>
+          <div class="aside-caption">
+            <span class="aside-rule"></span>
+            <p>Новый год жизни.<br>Новые истории впереди.</p>
+          </div>
+        </aside>
       </section>
 
-      <section class="sections" aria-labelledby="sections-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow section-eyebrow">НЕБОЛЬШАЯ КОЛЛЕКЦИЯ</p>
-            <h2 id="sections-title">Ещё немного тёплых слов</h2>
-          </div>
-          <p class="section-intro">Выбери раздел, который хочется открыть.</p>
+      <section class="words-section" id="words" aria-labelledby="words-title">
+        <div class="section-topline">
+          <span class="section-number">01 / РАЗДЕЛ</span>
+          <span class="section-caption">НЕСКОЛЬКО СЛОВ ДЛЯ ТЕБЯ</span>
         </div>
 
-        <a class="section-link" href="./page/words.pdf" target="_blank" rel="noopener">
-          <span class="section-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none">
-              <path d="M6.5 4.8h8.2l3 3v11.4H6.5V4.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-              <path d="M14.5 4.9v3.2h3.1M9.3 12h5.8M9.3 15.2h5.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-          </span>
-          <span class="section-link-copy">
-            <span class="section-link-title">Слова</span>
-            <span class="section-link-description">Пожелания и то, что хочется сказать</span>
-          </span>
-          <span class="section-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none">
-              <path d="M5 12h13M12 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </span>
+        <div class="section-heading">
+          <h2 id="words-title">Пожелания</h2>
+          <p>То, что хочется сказать<br class="desktop-break"> в этот день.</p>
+        </div>
+
+        <a class="content-link" href="./page/words.pdf" target="_blank" rel="noopener">
+          <span class="content-link-index">01</span>
+          <span class="content-link-title">Открыть слова</span>
+          <span class="content-link-description">Небольшая подборка пожеланий · PDF</span>
+          <span class="content-link-arrow" aria-hidden="true">↗</span>
         </a>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>Сделано с теплом</span>
-      <span class="footer-leaf" aria-hidden="true">✳</span>
+      <span>С теплом</span>
+      <span class="footer-divider" aria-hidden="true"></span>
+      <span>Этот день — твой.</span>
     </footer>
   </div>
 </body>

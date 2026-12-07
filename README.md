@@ -12,10 +12,6 @@
 
 `https://artyomka628.github.io/artyom-bday/`
 
-## Публикация
-
-Workflow в `.github/workflows/pages.yml` включает GitHub Pages и публикует сайт при каждом push в `main`.
-
 ## Что можно менять
 
 - Текст поздравления и название раздела — в `index.html`.
